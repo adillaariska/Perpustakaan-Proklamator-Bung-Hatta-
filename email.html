@@ -1,0 +1,86 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Email | Perpustakaan Proklamator Bung Hatta</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <div class="logo">
+        <img src="images/logo Perpustakaan.png" alt="Logo Perpustakaan">
+        <div>
+            <h2>Perpustakaan Proklamator Bung Hatta</h2>
+            <p>Perpustakaan Nasional Republik Indonesia</p>
+        </div>
+    </div>
+
+    <nav>
+        <a href="index.html">Beranda</a>
+        <a href="profil.html">Profil</a>
+        <a href="koleksi.html">Koleksi</a>
+        <a href="email.html" class="active">Email</a>
+    </nav>
+</header>
+
+<div class="page-banner">
+    <h1>Email Perpustakaan</h1>
+    <p>Hubungi kami melalui pesan elektronik</p>
+</div>
+
+<section class="content-page">
+    <div class="section-title">
+        <h2>Kirim Pesan</h2>
+        <p>Silakan isi formulir berikut untuk menghubungi perpustakaan.</p>
+    </div>
+
+    <form class="email-form"
+          action="mailto:perpusbunghatta@gmail.com"
+          method="post"
+          enctype="text/plain">
+
+        <label for="nama">Nama</label>
+        <input type="text"
+               id="nama"
+               name="Nama"
+               placeholder="Masukkan nama"
+               required>
+
+        <label for="email">Email</label>
+        <input type="email"
+               id="email"
+               name="Email"
+               placeholder="Masukkan email"
+               required>
+
+        <label for="subjek">Subjek</label>
+        <input type="text"
+               id="subjek"
+               name="Subjek"
+               placeholder="Subjek pesan"
+               required>
+
+        <label for="pesan">Pesan</label>
+        <textarea id="pesan"
+                  name="Pesan"
+                  placeholder="Tuliskan pesan Anda"
+                  required></textarea>
+
+        <button type="submit">Kirim Pesan</button>
+    </form>
+</section>
+
+<footer>
+    <p>© 2026 <span>Perpustakaan Proklamator Bung Hatta</span></p>
+	<p> 
+Adilla Ariska
+2311050090
+IPII C
+</p>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>
